@@ -1,0 +1,13 @@
+# dependencies & build output
+node_modules/
+client/dist/
+
+# local database (recreated + seeded on server start)
+server/seekho-demo.db*
+
+# downloaded videos (113MB, refetch with `npm run videos`)
+server/videos/
+
+# OS noise
+.DS_Store
+.claude/settings.local.json
